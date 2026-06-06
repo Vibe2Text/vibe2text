@@ -1,16 +1,49 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Vibe2Text/vibe2text** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🎙️ Vibe2Text
 
-Here are some ideas to get you started:
+### Транскрибация и расшифровка аудио и видео в текст с AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Распознавание речи · диаризация спикеров · краткое содержание · чат по записи
+
+[![Сайт](https://img.shields.io/badge/сайт-vibe2text.ru-7C5CFC?style=for-the-badge)](https://vibe2text.ru)
+[![Telegram бот для расшифровки речи](https://img.shields.io/badge/Telegram-@vibe2text_bot-229ED9?style=for-the-badge&logo=telegram)](https://t.me/vibe2text_bot)
+
+</div>
+
+---
+
+Привет 👋 Мы делаем **[Vibe2Text](https://vibe2text.ru)** — сервис, который
+переводит аудио и видео в текст. Загружаете запись встречи, интервью, подкаста,
+лекции или телефонного звонка — получаете готовую расшифровку: с разбивкой по
+спикерам, таймкодами, кратким содержанием и списком задач.
+
+### Что умеет сервис
+
+- 🎙️ **Транскрибация аудио и видео в текст** — точное распознавание русской речи онлайн
+- 👥 **Диаризация спикеров** — кто что сказал, расшифровка читается как диалог
+- 📝 **AI-саммари и action items** — краткое содержание и задачи из разговора
+- 💬 **Чат по транскрипту** — вопросы к записи на естественном языке
+- 📚 **Базы знаний и smart-reports** — семантический поиск и сводные отчёты
+- 🔗 **Импорт по ссылке** — транскрибация видео с YouTube, RuTube, VK, Vimeo
+- 📄 **Экспорт** — DOCX, PDF, субтитры SRT
+
+### Для разработчиков
+
+У Vibe2Text есть **API и встроенный MCP-сервер** — расшифровка аудио в текст
+встраивается прямо в ваши приложения и AI-агенты (Claude, Cursor, LangChain).
+
+| Репозиторий | Что |
+|---|---|
+| [`vibe2text-mcp`](https://github.com/Vibe2Text/vibe2text-mcp) | MCP-сервер и примеры интеграции |
+
+### Сценарии
+
+Расшифровка интервью и подкастов · протокол встречи · транскрибация звонков ·
+субтитры из видео · конспект лекций · перевод аудио в текст нейросетью.
+
+---
+
+<div align="center">
+<sub>🌐 <a href="https://vibe2text.ru">vibe2text.ru</a> — транскрибация и расшифровка аудио в текст онлайн</sub>
+</div>
